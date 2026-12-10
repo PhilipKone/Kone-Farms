@@ -169,10 +169,10 @@ export default function Food() {
         <div className="food-header-section">
           <h1 className="farms-headline">
             Ghanaian Flavor & <br className="desktop-break" />
-            <span className="emerald-luminance">Precision Agro-Processing.</span>
+            <span className="emerald-luminance">with Kone Shito.</span>
           </h1>
           <p className="farms-subheadline">
-            Farm-to-pantry excellence from Ghanaian smallholder partner farms. Handcrafted <strong>Kone Chips</strong> kettle-cooked to golden crispness and our authentic <strong>Kone Shito</strong> slow-cooked with organic Scotch Bonnet peppers.
+            Kettle-cooked <strong>Kone Chips</strong> and slow-cooked <strong>Kone Shito</strong> made from Ghanaian farm crops and scotch bonnet peppers.
           </p>
 
           {/* Product Category Segmented Control */}
@@ -466,11 +466,11 @@ export default function Food() {
                   </h2>
                   
                   <p className="product-lead-desc">
-                    Our signature black pepper sauce is slow-cooked over low flame using organic Scotch Bonnet peppers, pink shallots, wild dried herring, and smoked shrimp sourced directly from Ghanaian smallholder family farms.
+                    Slow-cooked with scotch bonnet peppers, shallots, dried herring, and smoked shrimp from Ghanaian growers.
                   </p>
 
                   <div className="tasting-notes-strip" style={{ borderColor: 'rgba(239, 68, 68, 0.3)', background: 'rgba(239, 68, 68, 0.06)' }}>
-                    <strong>Flavor Profile:</strong> Deep smoky umami with a fiery, lingering caramelized chili finish.
+                    <strong>Flavor Profile:</strong> Savory, smoky, and hot with a slow chili warmth.
                   </div>
 
                   <div className="shito-features-grid">
@@ -560,7 +560,7 @@ export default function Food() {
                 Trace Your Food Batch
               </h2>
               <p style={{ color: '#94a3b8', fontSize: '0.95rem', lineHeight: 1.5, margin: '0 0 1.25rem' }}>
-                Every bag of <strong>Kone Chips</strong> and jar of <strong>Kone Shito</strong> has an authenticated batch code laser-printed on the packaging. Enter your code to view verified harvest dates, soil telemetry logs, and laboratory food-safety reports.
+                Enter a batch code printed on your <strong>Kone Chips</strong> pouch or <strong>Kone Shito</strong> jar to check harvest and quality details.
               </p>
 
               <div className="sample-batch-tags">
@@ -624,10 +624,10 @@ export default function Food() {
               ✦ Official Kone Storefront & Wholesale Hub
             </div>
             <h3 className="market-bridge-title">
-              Looking to Order Wholesale Cartons or Stock Kone Foods?
+              Wholesale Cartons &amp; Stockist Orders
             </h3>
             <p className="market-bridge-desc">
-              All commercial ordering, volume carton calculators, retail margin projections, and direct WhatsApp invoice dispatches are now centralized in <strong>The Kone Market</strong>.
+              Use <strong>The Kone Market</strong> for carton pricing and margin estimates, or message us directly on WhatsApp.
             </p>
             <div className="market-bridge-actions">
               <a href="#market" className="farms-submit-btn" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>

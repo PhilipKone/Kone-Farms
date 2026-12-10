@@ -434,7 +434,7 @@ export default function Market() {
           </h1>
 
           <p className="farms-subheadline">
-            Fresh from our Ghanaian soils, handcrafted in our artisanal kitchens, and powered by smartFarm engineering. Sourcing for retail shelves, export quotas, or modern precision fields.
+            Cartons of Kone Chips and Shito, bulk farm produce, and field sensor setups for shops and growers.
           </p>
 
           {/* Value Badges */}
@@ -500,9 +500,9 @@ export default function Market() {
               <PepperIcon size={14} style={{ marginRight: '5px' }} />
               SPECIALTY AISLE
             </span>
-            <h2 className="shito-spotlight-title">The Kone Shito Supermarket</h2>
+            <h2 className="shito-spotlight-title">Kone Shito Editions</h2>
             <p className="shito-spotlight-desc">
-              Looking for our signature Ghanaian hot pepper sauce? Explore 3D interactive jars, chef pairing guides, Scoville heat metrics, and wholesale cartons.
+              Browse Red, Coastal Blue, Green, and Gold jars, heat notes, 3D jar views, and bundles.
             </p>
           </div>
           <a href="#shito" className="shito-spotlight-btn">
@@ -684,10 +684,10 @@ export default function Market() {
                   <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                   <circle cx="12" cy="7" r="4"></circle>
                 </svg>
-                Merchant Dispatch Order
+                Stockist Order Details
               </h3>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', marginBottom: '1.25rem' }}>
-                Submit your store details to receive official dispatch credentials and instantaneous WhatsApp dispatch confirmation.
+                Enter your shop details to send an order summary on WhatsApp.
               </p>
 
               {orderSubmitted ? (
