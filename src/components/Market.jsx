@@ -782,14 +782,41 @@ export default function Market() {
                     </select>
                   </div>
 
-                  <button 
-                    type="submit" 
-                    disabled={submittingOrder}
-                    className="farms-submit-btn" 
-                    style={{ width: '100%', marginTop: '1rem' }}
-                  >
-                    {submittingOrder ? 'Processing Invoice...' : 'Generate Invoice & Order on WhatsApp ➔'}
-                  </button>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginTop: '1rem' }}>
+                    <a
+                      href={`https://pay.codkon.com/?${new URLSearchParams({
+                        division: 'Kone Farms',
+                        service: `${activePricing.unitName} x${orderQuantity}`,
+                        amount: String(totalCost),
+                        ...(distributorName.trim() ? { name: distributorName.trim() } : {}),
+                        ...(distributorEmail.trim() ? { email: distributorEmail.trim() } : {}),
+                        ...(distributorPhone.trim() ? { phone: distributorPhone.trim() } : {}),
+                        returnUrl: 'https://farms.codkon.com/'
+                      }).toString()}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="farms-submit-btn"
+                      style={{ width: '100%', textAlign: 'center', textDecoration: 'none', display: 'block', boxSizing: 'border-box' }}
+                    >
+                      Pay GHS {totalCost}.00 Online via Kone Pay &rarr;
+                    </a>
+                    <button
+                      type="submit"
+                      disabled={submittingOrder}
+                      style={{
+                        width: '100%',
+                        padding: '0.75rem 1rem',
+                        borderRadius: '12px',
+                        border: '1px solid rgba(16, 185, 129, 0.35)',
+                        background: 'rgba(16, 185, 129, 0.08)',
+                        color: '#6ee7b7',
+                        fontWeight: 600,
+                        cursor: 'pointer'
+                      }}
+                    >
+                      {submittingOrder ? 'Processing Invoice...' : 'or Generate Invoice on WhatsApp'}
+                    </button>
+                  </div>
                 </form>
               )}
             </div>
