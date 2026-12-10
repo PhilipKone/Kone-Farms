@@ -2,14 +2,15 @@ import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './components/Home';
-import Farms from './components/Farms';
-import Food from './components/Food';
-import Agritech from './components/Agritech';
-import Sitemap from './components/Sitemap';
-import Blog from './components/Blog';
-import BlogPost from './components/BlogPost';
-import Market from './components/Market';
-import ShitoPage from './components/ShitoPage';
+import { lazy, Suspense } from 'react';
+const Farms = lazy(() => import('./components/Farms'));
+const Food = lazy(() => import('./components/Food'));
+const Agritech = lazy(() => import('./components/Agritech'));
+const Sitemap = lazy(() => import('./components/Sitemap'));
+const Blog = lazy(() => import('./components/Blog'));
+const BlogPost = lazy(() => import('./components/BlogPost'));
+const Market = lazy(() => import('./components/Market'));
+const ShitoPage = lazy(() => import('./components/ShitoPage'));
 import { getShitoProductBySlug } from './data/shitoProducts';
 
 const routeMetadata = {
@@ -228,7 +229,9 @@ export default function App() {
     <div className="farms-page-wrapper">
       <Navbar currentRoute={route} />
       <main className="farms-main-viewport">
-        {renderContent()}
+        <Suspense fallback={<div style={{ minHeight: '50vh', display: 'grid', placeItems: 'center', opacity: 0.7 }}>Loading...</div>}>
+          {renderContent()}
+        </Suspense>
       </main>
       <Footer />
     </div>
