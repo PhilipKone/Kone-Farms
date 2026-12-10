@@ -377,7 +377,7 @@ export default function Market() {
     setOrderSubmitted(true);
 
     // Open WhatsApp link in new tab
-    window.open(`https://wa.me/233240000000?text=${msg}`, '_blank');
+    window.open(`https://wa.me/233551993820?text=${msg}`, '_blank');
   };
 
   // Open inquiry modal for bulk crops or hardware
@@ -420,7 +420,7 @@ export default function Market() {
     );
 
     setInquirySuccess(true);
-    window.open(`https://wa.me/233240000000?text=${msg}`, '_blank');
+    window.open(`https://wa.me/233551993820?text=${msg}`, '_blank');
   };
 
   return (

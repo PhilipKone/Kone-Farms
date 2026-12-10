@@ -634,7 +634,7 @@ export default function Food() {
                 Open The Kone Market ➔
               </a>
               <a 
-                href="https://wa.me/233240000000?text=Hello%20Kone%20Farms%20Logistics%2C%20I%20would%20like%20to%20inquire%20about%20ordering%20wholesale%20cartons." 
+                href="https://wa.me/233551993820?text=Hello%20Kone%20Farms%20Logistics%2C%20I%20would%20like%20to%20inquire%20about%20ordering%20wholesale%20cartons." 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="market-btn-secondary" 
