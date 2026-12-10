@@ -14,7 +14,7 @@ export default function Home() {
         </h1>
         
         <p className="home-subheadline">
-          Empowering Ghanaian smallholder farms, artisanal food production, and open-source agritech research.
+          Crops, snacks, and field telemetry built around local growers.
         </p>
 
         {/* Division Showcase Grid */}
@@ -36,7 +36,7 @@ export default function Home() {
             <div className="div-card-body">
               <h2 className="div-h3">Farms</h2>
               <p className="div-desc">
-                Direct farming partnerships across Ghana. Cultivating Golden Plantain, White Yam, and Scotch Bonnet peppers under 100% fair-trade standards.
+                Growing plantain, white yam, and scotch bonnet peppers with partner growers in Ghana.
               </p>
 
               <div className="div-btn">
@@ -65,7 +65,7 @@ export default function Home() {
             <div className="div-card-body">
               <h2 className="div-h3">Food</h2>
               <p className="div-desc">
-                Premium packaged foods. Featuring crisp kettle-cooked plantain, yam, and potato chips paired with authentic savory Kone Shito sauce.
+                Kettle-cooked plantain, yam, and potato chips alongside Kone Shito jars and bundles.
               </p>
 
               <div className="div-btn">
@@ -94,7 +94,7 @@ export default function Home() {
             <div className="div-card-body">
               <h2 className="div-h3">Agritech Research & Blueprints</h2>
               <p className="div-desc">
-                Open-source engineering and IoT blueprints for tropical agriculture. Researching solar telemetry, precision soil moisture sensing, and low-waste irrigation.
+                Notes and setups for soil moisture probes, solar nodes, and drip irrigation in tropical plots.
               </p>
 
               <div className="div-btn">
@@ -121,7 +121,7 @@ export default function Home() {
             </div>
             <h3 className="wholesale-headline">Bulk Supply & Farming Inquiries</h3>
             <p className="wholesale-text">
-              Direct B2B supply of organic crops, packaged retail snacks, and contract agricultural partnerships with container export freight.
+              Carton orders, bulk produce, and supply inquiries handled directly on WhatsApp.
             </p>
           </div>
           <div className="wholesale-banner-actions">

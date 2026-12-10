@@ -523,7 +523,7 @@ export default function Agritech() {
           </div>
 
           <p style={{ color: '#94a3b8', fontSize: '0.9rem', margin: '0.75rem 0 1rem', lineHeight: 1.6 }}>
-            Kone Farms agronomists and partner field managers record physical crop and soil health audits directly into our centralized verification log.
+            Record plot soil and leaf checks with timestamp and location.
           </p>
 
           {logSubmitted ? (
@@ -534,7 +534,7 @@ export default function Agritech() {
                 </svg>
               </div>
               <strong style={{ display: 'block', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Inspection Record Saved to Field Audit!</strong>
-              <p style={{ fontSize: '0.85rem', margin: 0 }}>Your physical agronomy observations have been committed with timestamp and plot coordinates.</p>
+              <p style={{ fontSize: '0.85rem', margin: 0 }}>Field check saved with timestamp and plot details.</p>
             </div>
           ) : (
             <form onSubmit={handleFieldLogSubmit}>
@@ -612,7 +612,7 @@ export default function Agritech() {
                 className="farms-submit-btn"
                 style={{ marginTop: '1rem', width: 'auto', padding: '0.85rem 2rem' }}
               >
-                {isSubmittingLog ? 'Saving to Cloud...' : 'Commit Field Inspection Log ➔'}
+                {isSubmittingLog ? 'Saving to Cloud...' : 'Save Field Log ➔'}
               </button>
             </form>
           )}
@@ -626,15 +626,15 @@ export default function Agritech() {
               <polyline points="2 17 12 22 22 17"></polyline>
               <polyline points="2 12 12 17 22 12"></polyline>
             </svg>
-            The Engineering Behind smartFarm
+            How smartFarm Is Built
           </h2>
           <p style={{ color: '#94a3b8', fontSize: '0.95rem', lineHeight: 1.7, margin: 0 }}>
-            Our smartFarm agricultural monitoring system is a product of multidisciplinary collaboration across Kone Technologies.
-            The solar telemetry hardware nodes and micro-controllers are engineered and field-tested by researchers at the
+            Field sensor hardware and telemetry are built across Kone Technologies.
+            Sensor nodes and controllers are engineered and tested with
             <a href="https://lab.codkon.com" target="_blank" rel="noopener noreferrer" style={{ color: '#38bdf8', textDecoration: 'none', fontWeight: 600, margin: '0 4px' }}>Kone Lab</a>
-            division, while the automated database sync channels and telemetry dashboard logic are maintained in collaboration with the
+            , while cloud sync and dashboard tools are maintained with
             <a href="https://code.codkon.com" target="_blank" rel="noopener noreferrer" style={{ color: '#22c55e', textDecoration: 'none', fontWeight: 600, margin: '0 4px' }}>Kone Code</a>
-            software engineering branch.
+            .
           </p>
         </div>
 
@@ -654,7 +654,7 @@ export default function Agritech() {
                 </svg>
               </div>
               <h4 className="tool-title">IoT Water Valve</h4>
-              <p className="tool-desc">Micro-controlled drip irrigation valves that turn on/off based on real-time root zone soil hydration thresholds.</p>
+              <p className="tool-desc">Drip valves that open or close based on root-zone soil moisture.</p>
             </div>
             <div className="tool-card">
               <div className="tool-icon">
@@ -663,7 +663,7 @@ export default function Agritech() {
                 </svg>
               </div>
               <h4 className="tool-title">Telemetry Hub</h4>
-              <p className="tool-desc">Wireless node sending temperature, atmospheric solar irradiance, and moisture readings directly to the cloud.</p>
+              <p className="tool-desc">Field node sending temperature, sunlight, and moisture readings.</p>
             </div>
             <div className="tool-card">
               <div className="tool-icon">
@@ -673,7 +673,7 @@ export default function Agritech() {
                 </svg>
               </div>
               <h4 className="tool-title">Solar Power Grid</h4>
-              <p className="tool-desc">100% solar-driven field units with battery backup, making our field monitoring completely grid-independent.</p>
+              <p className="tool-desc">Solar panels and battery backup for off-grid plots.</p>
             </div>
           </div>
         </div>
